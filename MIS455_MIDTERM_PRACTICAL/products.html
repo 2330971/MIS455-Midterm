@@ -2,51 +2,70 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>TechGear Hub - Products</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <!-- Student Name: Enan Israq, Student ID: 2330971 -->
-    <h1>Products Page</h1>
-    <header>
-    <nav>
-        <div class="logo">TechGear Hub</div>
-        <ul>
-            <li><a href="index.html">Home</a></li>
-            <li><a href="products.html">Products</a></li>
-            <li><a href="contact.html">Contact Us</a></li>
-        </ul>
-    </nav>
-</header>
-<main>
-    <h1>Our Electronics Collection</h1>
-    <p>Explore our premium hardware catalog below. Each product is engineered using premium materials and tested to guarantee unmatched reliability.</p>
-    <p>Click the button on any item to reserve yours today with free delivery options available on all orders above $50.</p>
 
-    <div class="grid-container">
-        <div class="grid-card">
-            <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=600&q=80" alt="Headphones">
-            <h3>Pro Studio Headphones</h3>
-            <p>High-resolution wireless audio with 35-hour playback time.</p>
-            <div class="price">$199.99</div>
+    <header>
+        <nav>
+            <div class="logo">TechGear Hub</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Our Electronics Collection</h1>
+        
+        <p>Explore our premium hardware catalog below. Each product is engineered using premium materials and rigorously tested to guarantee unmatched reliability for professional and personal use.</p>
+
+        <p>Click the "Add to Cart" button on any item to reserve yours today with free delivery options available on all orders above $50.</p>
+
+        <!-- Requirement 5: Display - Grid CSS Property -->
+        <div class="grid-container">
+            <div class="grid-card">
+                <img src="https://picsum.photos/id/2/600/400" alt="Pro Studio Headphones">
+                <h3>Pro Studio Headphones</h3>
+                <p>High-resolution wireless audio with 35-hour playback time and ultra-soft memory foam ear cushions.</p>
+                <div class="price">$199.99</div>
+                <!-- Requirement 6: Button #2 with onclick JavaScript Event Handler -->
+                <button class="btn-secondary" onclick="addToCart('Pro Studio Headphones')">Add to Cart</button>
+            </div>
+
+            <div class="grid-card">
+                <img src="https://picsum.photos/id/1059/600/400" alt="Apex Fitness Smartwatch">
+                <h3>Apex Fitness Smartwatch</h3>
+                <p>Water-resistant smartwatch featuring OLED touchscreen, heart rate tracking, and integrated GPS.</p>
+                <div class="price">$149.99</div>
+                <button class="btn-secondary" onclick="addToCart('Apex Fitness Smartwatch')">Add to Cart</button>
+            </div>
+
+            <div class="grid-card">
+                <img src="https://picsum.photos/id/201/600/400" alt="Pro Tactile Mechanical Keyboard">
+                <h3>Pro Tactile Mechanical Keyboard</h3>
+                <p>Compact mechanical keyboard equipped with linear red switches, aluminum body, and detachable Type-C cable.</p>
+                <div class="price">$119.99</div>
+                <button class="btn-secondary" onclick="addToCart('Pro Tactile Mechanical Keyboard')">Add to Cart</button>
+            </div>
         </div>
-        <div class="grid-card">
-            <img src="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?auto=format&fit=crop&w=600&q=80" alt="Smartwatch">
-            <h3>Apex Fitness Smartwatch</h3>
-            <p>Water-resistant smartwatch featuring OLED touchscreen and GPS.</p>
-            <div class="price">$149.99</div>
-        </div>
-        <div class="grid-card">
-            <img src="https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?auto=format&fit=crop&w=600&q=80" alt="Keyboard">
-            <h3>Pro Mechanical Keyboard</h3>
-            <p>Compact mechanical keyboard equipped with linear red switches.</p>
-            <div class="price">$119.99</div>
-        </div>
-    </div>
-    <p>All tech products purchased through TechGear Hub include a standard 1-year replacement warranty.</p>
-</main>
-<footer>
-    <p>&copy; 2026 TechGear Hub. All rights reserved.</p>
-</footer>
+
+        <p>All tech products purchased through TechGear Hub include a standard 1-year replacement warranty and 30-day money-back guarantee.</p>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TechGear Hub. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function addToCart(productName) {
+            alert(productName + " has been successfully added to your cart!");
+        }
+    </script>
 </body>
 </html>

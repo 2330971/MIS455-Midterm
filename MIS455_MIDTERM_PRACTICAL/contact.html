@@ -38,6 +38,14 @@
                     <label for="message">Message</label>
                     <textarea id="message" rows="5" required placeholder="How can we help you?"></textarea>
                 </div>
+            <button type="submit" class="btn-primary" onclick="submitForm(event)">Send Message</button>
+
+<script>
+    function submitForm(e) {
+        e.preventDefault();
+        alert("Thank you! Your message has been sent successfully.");
+    }
+</script>
             </form>
         </div>
         <div class="flex-card" style="flex: 1; min-width: 280px;">
